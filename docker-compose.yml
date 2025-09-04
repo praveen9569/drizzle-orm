@@ -1,0 +1,11 @@
+services:
+ postgres:
+   image: postgres:17.4
+   container_name: node_orm_postgres
+   environment:
+     POSTGRES_USER: user
+     POSTGRES_PASSWORD: password
+     POSTGRES_DB: mydatabase
+   ports:
+     - "5432:5432"
+  
